@@ -9,6 +9,8 @@ title: Databases
 
 **Code:** [Original (CS 465)](https://github.com/Abbey-Reese21/cs465-Fullstack/tree/main) | [Enhanced](https://github.com/Abbey-Reese21/cs465-Fullstack/tree/cs499-enhancement-three) | [Milestone narrative (Word)](artifacts/narratives/Reese_CS499_Milestone4_Narrative.docx)
 
+*The enhanced branch also includes the Software Design enhancement's security improvements, so it represents the final version of Travlr Getaways.*
+
 ### The Artifact
 
 This enhancement focuses on the MongoDB database behind Travlr Getaways, the CS 465 application. The original database held only trips and users, stored prices as text, and supported only basic create, read, update, and delete queries.
